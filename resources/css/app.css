@@ -1,0 +1,15 @@
+/* Добавьте в ваш CSS файл */
+.object-fit-contain {
+    object-fit: contain !important;
+}
+
+.max-h-none {
+    max-height: none !important;
+}
+
+/* Или более глобально для всех изображений в объявлениях */
+.property-image {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
